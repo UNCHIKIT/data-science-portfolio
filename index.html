@@ -258,6 +258,8 @@
 </section>
 <section id="electricity"><header><span>Semester project · Class G, Team 03</span><h2>The Power-Hungry World</h2></header><p>How did final electricity consumption change between 1990 and 2022, and which countries and sectors accounted for the most use? Working with Class G, Team 03, I built a Python pipeline to clean UN Energy Balance records, convert terajoules to terawatt-hours (TWh), and aggregate consumption by country, region and sector. We flagged estimates so readers can trace where national sources filled gaps.</p>
 <p>Reported consumption rose from 8,275 to 24,936 TWh, an increase of 201%. Restricting the comparison to the same 179 areas observed every year gives a smaller increase of 185%. Changing coverage matters even when both series show strong growth.</p>
+<figure id="coverage-comparison"><a href="images/electricity/coverage-comparison.png"><img src="images/electricity/coverage-comparison.png" alt="Two electricity consumption indices start at 100 in 1990, separate sharply in 1992, and reach 301 and 285 in 2022. Bars show how many areas reported each year."></a><figcaption>The gap opened mainly in 1992, when reporting coverage increased from 181 to 205 areas. The indices were already 15.7 points apart that year, compared with 16.7 in 2022. Each line uses its own 1990 total as the baseline. <a href="https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03/blob/main/Datasets/analysis_country_year.csv">Source data</a></figcaption></figure>
+
 <p>The top 30 reporting countries accounted for 88.6% of the 2022 total. The map shows total use, so country size and population affect how comparisons should be read.</p>
 <p>Industry accounted for about 44% of consumption in the 2022 sector breakdown. These figures measure electricity delivered to end users. Explaining why industry uses more in one country than another would require additional data.</p>
 <p><strong>Status</strong> · Completed December 2026. <a href="https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03">Team repository, data sources and reproduction instructions</a> · <a href="https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03/blob/main/Notebooks/Project_Results_and_Visual_Storytelling.ipynb">Results notebook</a> · <a href="https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03/blob/main/Final_Submission/cisc7204-Class_G-Team_03-FinalReport.pdf">Final report</a></p>
@@ -283,7 +285,7 @@
 </div></section>
 <section id="reflection"><header><span></span><h2>Reflection</h2></header><p>Across these projects, the decision that most affected my interpretation was choosing who or what belongs in a comparison. In Assignment 1, ranking income within each survey year let me ask how people compared with their peers. Looking at national income over five decades answered a separate question and produced a different pattern. In Assignment 2, keeping people who skipped the income question gave us a larger sample for studying marital status. The confidence interval helped me communicate the size and precision of the gap while acknowledging how little a group average says about one person's experience.</p>
 <p>The electricity project brought that lesson into the data pipeline. A chart of all reporting areas tells readers how much consumption the available records capture. Repeating the calculation for areas observed every year shows how much the answer depends on coverage. Connecting both figures to the notebook makes the comparison easier to inspect and reproduce.</p>
-<p>My next improvement would be to show the two electricity trends together, indexed to 1990, with the number of reporting areas beneath each year. A reader could then see when coverage changed and judge how much that change affects the headline growth estimate.</p>
+<p>After Kelden asked when the two trends diverged, I plotted both with 1990 set to 100 and added a count of reporting areas beneath each year. Most of the gap was already visible in 1992. My next step would be to identify which newly reporting areas contributed most to that early difference.</p>
 </section>
 <section id="evidence"><header><span>Moodle portfolio rubric</span><h2>Evidence and reproducibility</h2></header><table>
 <thead>
@@ -317,7 +319,7 @@
 <tr class="odd">
 <td>Deployment and testing</td>
 <td style="text-align: right;">15</td>
-<td><a href="https://unchikit.github.io/data-science-portfolio/">Live website</a> and <a href="https://github.com/UNCHIKIT/data-science-portfolio/commits/main/">portfolio commit history</a>. Classmate feedback and the corresponding improvement commit require separate evidence.</td>
+<td><a href="https://unchikit.github.io/data-science-portfolio/">Live website</a> and <a href="https://github.com/UNCHIKIT/data-science-portfolio/commits/main/">portfolio commit history</a>. Kelden requested a direct comparison of the two trends. The <a href="#coverage-comparison">indexed chart</a> shows when they diverged. <a href="https://github.com/UNCHIKIT/data-science-portfolio/issues/1">Peer feedback and linked improvement commit</a>.</td>
 </tr>
 <tr class="even">
 <td>Submission, reflection and responsible sharing</td>
