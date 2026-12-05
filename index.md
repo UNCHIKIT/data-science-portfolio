@@ -15,52 +15,51 @@ documentation that lets anyone re-run the result.
 - Git version control and project documentation
 - Reproducible pipelines with validation and sensitivity checks
 
-## Featured Project: The Power-Hungry World
+## Assignment 1 — Income and happiness in America
 
-### Research Question
+Are higher-income Americans happier than their peers, and does that relationship also appear over time? For my individual proposal, I compared 64,848 General Social Survey respondents across 35 waves from 1972 to 2024. Ranking family income within each survey year let me compare people with their contemporaries. World Bank real GDP per capita supplied the national context.
 
-How has electricity consumption changed across the world's countries and regions
-between 1990 and 2022, and which countries and sectors account for the largest
-shares of that consumption?
+| Share reporting “very happy” | Lower endpoint | Upper endpoint |
+|---|---:|---:|
+| Across income groups | Poorest fifth · 20.7% | Richest fifth · 39.7% |
+| Across survey years | 1972 · 30.3% | 2024 · 19.8% |
 
-### Approach
+The richest fifth was about twice as likely to report being very happy as the poorest fifth. Over the same period, US real GDP per person rose 2.49 times while the national share reporting high happiness fell. These observational comparisons answer different questions. Changes in how the survey was administered also complicate the comparison across decades.
 
-I built an eight-step Python pipeline that downloads the UN Energy Balance data in a
-single request, parses it into a cleaned table, and maps each country to a region and
-a map polygon. It then produces country-by-year and region-by-year tables, applies
-documented data decisions with explicit flags, runs four layers of validation, and
-generates eighteen figures plus an interactive dashboard. Window, unit and sector
-definitions were fixed before the first figure was drawn.
+**Status** · Completed individual assignment. [Python labs and assignment repository](https://github.com/UNCHIKIT/CISC7204-mc65308-2026GitHub) · [Analysis notebook with figures](https://github.com/UNCHIKIT/CISC7204-mc65308-2026GitHub/blob/main/Project_Proposal/CISC7204%20Assgn01%20-%20Project%20Ideation%20Validation.ipynb)
 
-### Visualization
+## Assignment 2 — Marriage and reported happiness
 
-![Global electricity consumption, 1990–2022](images/output_1_global_trend.png)
+Does the happiness gap vary by marital status? For our paired proposal, we compared five marital-status groups across 72,087 usable GSS responses. We kept respondents who had skipped the income question because marital status was the variable under study.
 
-![World final electricity consumption by country, 2022](images/output_7_map_2022.png)
+![Percentage reporting high happiness by marital status](https://raw.githubusercontent.com/UNCHIKIT/CISC7204-Assgn-02/main/figures/mr_f1_gradient.png)
 
-![World electricity consumption by sector, 1990 vs 2022](images/output_4_sector_structure.png)
+Across the pooled sample, 38.8% of married respondents and 19.6% of never-married respondents reported being very happy. The difference was 19.2 percentage points (bootstrap 95% interval, 18.5–20.0). The survey captures different people in each wave, so this gap cannot tell us how an individual's happiness changes after marriage.
 
-### Findings
+**Status** · Completed pair assignment. [Assignment repository and visualization labs](https://github.com/UNCHIKIT/CISC7204-Assgn-02) · [Analysis notebook](https://github.com/UNCHIKIT/CISC7204-Assgn-02/blob/main/CISC7204%20Assgn02%20-%20Revised%20Ideation%20-%20Marriage.ipynb)
 
-World final electricity consumption grew from 8,275 TWh in 1990 to 24,936 TWh in
-2022 — a rise of 201 per cent. The top 30 countries hold 88.6 per cent of the 2022
-total, and China alone accounts for 8,200 TWh, about a third of the world. Industry
-is the largest end-use sector (44 per cent), followed by services/other (27 per cent)
-and residential (27 per cent), with transport small (2 per cent). The four sectors
-sum exactly to the reported total in every one of the 6,932 country-years.
+## Team project — The Power-Hungry World
 
-### Limitation
+How did final electricity consumption change between 1990 and 2022, and which countries and sectors accounted for the most use? Working with Class G, Team 03, I built a Python pipeline to clean UN Energy Balance records, convert terajoules to terawatt-hours (TWh), and aggregate consumption by country, region and sector. We flagged estimates so readers can trace where national sources filled gaps.
 
-The results describe reported, country-level final consumption; they do not establish
-causal drivers. Coverage is uneven — some countries have gaps (for example Germany
-has no 1990 row, and Pakistan omits industry in 1990–92), which are handled with
-documented, flagged estimates. Generation is a separate quantity from consumption and
-is not mixed into the sector shares.
+![Final electricity consumption across reporting areas from 1990 to 2022](images/output_1_global_trend.png)
 
-### Project Repository
+Reported consumption rose from 8,275 to 24,936 TWh, an increase of 201%. Restricting the comparison to the same 179 areas observed every year gives a smaller increase of 185%. Changing coverage matters even when both series show strong growth.
 
-[View the code and full documentation](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03)
+![Map of final electricity consumption by country in 2022](images/output_7_map_2022.png)
 
-### Status
+The top 30 reporting countries accounted for 88.6% of the 2022 total. The map shows total use, so country size and population affect how comparisons should be read.
 
-Completed — December 2026.
+![Sector shares of final electricity consumption in 1990 and 2022](images/output_4_sector_structure.png)
+
+Industry accounted for about 44% of consumption in the 2022 sector breakdown. These figures measure electricity delivered to end users. Explaining why industry uses more in one country than another would require additional data.
+
+**Status** · Completed December 2026. [Team repository, data sources and reproduction instructions](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03) · [Results notebook](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03/blob/main/Notebooks/Project_Results_and_Visual_Storytelling.ipynb) · [Final report](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03/blob/main/Final_Submission/cisc7204-Class_G-Team_03-FinalReport.pdf)
+
+## Reflection
+
+Across these projects, the decision that most affected my interpretation was choosing who or what belongs in a comparison. In Assignment 1, ranking income within each survey year let me ask how people compared with their peers. Looking at national income over five decades answered a separate question and produced a different pattern. In Assignment 2, keeping people who skipped the income question gave us a larger sample for studying marital status. The confidence interval helped me communicate the size and precision of the gap while acknowledging how little a group average says about one person's experience.
+
+The electricity project brought that lesson into the data pipeline. A chart of all reporting areas tells readers how much consumption the available records capture. Repeating the calculation for areas observed every year shows how much the answer depends on coverage. Connecting both figures to the notebook makes the comparison easier to inspect and reproduce.
+
+My next improvement would be to show the two electricity trends together, indexed to 1990, with the number of reporting areas beneath each year. A reader could then see when coverage changed and judge how much that change affects the headline growth estimate.
