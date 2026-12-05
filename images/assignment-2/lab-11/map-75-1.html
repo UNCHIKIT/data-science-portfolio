@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_da8b1d683e6da3404a94a299b3e09fdc {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_da8b1d683e6da3404a94a299b3e09fdc" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_da8b1d683e6da3404a94a299b3e09fdc = L.map(
+                "map_da8b1d683e6da3404a94a299b3e09fdc",
+                {
+                    center: [-25.0, 135.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_09d1c22267d80f766959c4a03003191d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_09d1c22267d80f766959c4a03003191d.addTo(map_da8b1d683e6da3404a94a299b3e09fdc);
+        
+    
+            var feature_group_18466811ad7d7b7bf7ca645f377df51a = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_db8d60859a2ec36916a567574f71d13f = L.circleMarker(
+                [-31.8759835, 147.2869493],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_7e173936993a6784b20d88f034dd098d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca588a681be82735e3d59f8623a6df49 = $(`<div id="html_ca588a681be82735e3d59f8623a6df49" style="width: 100.0%; height: 100.0%;">NSW</div>`)[0];
+                popup_7e173936993a6784b20d88f034dd098d.setContent(html_ca588a681be82735e3d59f8623a6df49);
+            
+        
+
+        circle_marker_db8d60859a2ec36916a567574f71d13f.bindPopup(popup_7e173936993a6784b20d88f034dd098d)
+        ;
+
+        
+    
+    
+            var circle_marker_17e179abc3cda2df8a3e9cd560addaad = L.circleMarker(
+                [-22.1646782, 144.5844903],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_0f418198b1bd095e7c2aaade9de28450 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7fce368b5159db8f4b70f0442736b601 = $(`<div id="html_7fce368b5159db8f4b70f0442736b601" style="width: 100.0%; height: 100.0%;">QL</div>`)[0];
+                popup_0f418198b1bd095e7c2aaade9de28450.setContent(html_7fce368b5159db8f4b70f0442736b601);
+            
+        
+
+        circle_marker_17e179abc3cda2df8a3e9cd560addaad.bindPopup(popup_0f418198b1bd095e7c2aaade9de28450)
+        ;
+
+        
+    
+    
+            var circle_marker_bc312a23af0e9677da4e6fae144a66ef = L.circleMarker(
+                [-30.5343665, 135.6301212],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_2e3a7e06ce223a0ef0dee5a1780959d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c37b6293c65f4694dac3a7f80189d028 = $(`<div id="html_c37b6293c65f4694dac3a7f80189d028" style="width: 100.0%; height: 100.0%;">SA</div>`)[0];
+                popup_2e3a7e06ce223a0ef0dee5a1780959d9.setContent(html_c37b6293c65f4694dac3a7f80189d028);
+            
+        
+
+        circle_marker_bc312a23af0e9677da4e6fae144a66ef.bindPopup(popup_2e3a7e06ce223a0ef0dee5a1780959d9)
+        ;
+
+        
+    
+    
+            var circle_marker_106f0f05464588eaa7163f8e7203c634 = L.circleMarker(
+                [-42.035067, 146.6366887],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_301ae246d689e12a6873dffaf949f8aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e2407e72674e5f082c3ab8598f5dc81 = $(`<div id="html_0e2407e72674e5f082c3ab8598f5dc81" style="width: 100.0%; height: 100.0%;">TA</div>`)[0];
+                popup_301ae246d689e12a6873dffaf949f8aa.setContent(html_0e2407e72674e5f082c3ab8598f5dc81);
+            
+        
+
+        circle_marker_106f0f05464588eaa7163f8e7203c634.bindPopup(popup_301ae246d689e12a6873dffaf949f8aa)
+        ;
+
+        
+    
+    
+            var circle_marker_d7669ffcf84d3abc17dc8505f81617c1 = L.circleMarker(
+                [-36.5986096, 144.6780052],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_289f7a5eb2438dc61fdbfd81fac43051 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_019df8f993fefb36acc6528f29092e7c = $(`<div id="html_019df8f993fefb36acc6528f29092e7c" style="width: 100.0%; height: 100.0%;">VI</div>`)[0];
+                popup_289f7a5eb2438dc61fdbfd81fac43051.setContent(html_019df8f993fefb36acc6528f29092e7c);
+            
+        
+
+        circle_marker_d7669ffcf84d3abc17dc8505f81617c1.bindPopup(popup_289f7a5eb2438dc61fdbfd81fac43051)
+        ;
+
+        
+    
+    
+            var circle_marker_4b4f1c7237bf56598368ac8b623267d9 = L.circleMarker(
+                [-25.2303005, 121.0187246],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_dcc251f66796609c16993715611966c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_657303146ebefbd1bbb3d0eb4956dc75 = $(`<div id="html_657303146ebefbd1bbb3d0eb4956dc75" style="width: 100.0%; height: 100.0%;">WA</div>`)[0];
+                popup_dcc251f66796609c16993715611966c2.setContent(html_657303146ebefbd1bbb3d0eb4956dc75);
+            
+        
+
+        circle_marker_4b4f1c7237bf56598368ac8b623267d9.bindPopup(popup_dcc251f66796609c16993715611966c2)
+        ;
+
+        
+    
+    
+            var circle_marker_ec91dbb2b178321327d37c8c839f261c = L.circleMarker(
+                [-19.491411, 132.550964],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_18466811ad7d7b7bf7ca645f377df51a);
+        
+    
+        var popup_a8915d3f3084f1aeb8a716edfdcaba7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c4311896a8f6da324baf8b162fceccd6 = $(`<div id="html_c4311896a8f6da324baf8b162fceccd6" style="width: 100.0%; height: 100.0%;">NT</div>`)[0];
+                popup_a8915d3f3084f1aeb8a716edfdcaba7d.setContent(html_c4311896a8f6da324baf8b162fceccd6);
+            
+        
+
+        circle_marker_ec91dbb2b178321327d37c8c839f261c.bindPopup(popup_a8915d3f3084f1aeb8a716edfdcaba7d)
+        ;
+
+        
+    
+    
+            feature_group_18466811ad7d7b7bf7ca645f377df51a.addTo(map_da8b1d683e6da3404a94a299b3e09fdc);
+        
+</script>
+</html>
